@@ -43,6 +43,12 @@ Because browsers block fetches of local files for security reasons, ClassViz mus
    * *Download as SVG*, or
    * *Open SVG in new tab*
 
+## Experimental Lumina layout
+
+Select **lumina (experimental)** in Graph → Layout algorithm and click **Relayout**. The optional extension is loaded from jsDelivr (version 1.2.0); no npm install or build step is required. Klay remains the default. If the extension cannot load or register, the Lumina option remains disabled and other layouts are still available.
+
+Lumina is a structure-aware layout designed to expose graph motifs. Its behavior on ClassViz compound nodes and dense dependency graphs is experimental; compare with Klay or fCoSE before using it for exported diagrams. Like other layouts, it receives the entire graph, including hidden relationships.
+
 ## Running with Docker
 
 A `Dockerfile` is included for containerised deployment. It uses `nginx:alpine` and copies the entire project into `/usr/share/nginx/html`, serving the app on port 80.

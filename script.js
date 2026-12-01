@@ -8,4 +8,7 @@ TODO
 */
 import { bootstrapApp } from './src/app/bootstrap.js';
 
+import { enableLumina } from './src/app/luminaLayout.js';
+
 bootstrapApp();
+void enableLumina(window.cytoscape, document.getElementById('layout-lumina'));
